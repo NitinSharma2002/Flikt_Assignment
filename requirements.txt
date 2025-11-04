@@ -1,0 +1,12 @@
+fastapi==0.115.4
+uvicorn[standard]==0.32.0
+Pillow==10.4.0
+pytesseract==0.3.13
+scikit-learn==1.5.2
+numpy==1.26.4
+python-multipart==0.0.9
+starlette==0.41.2
+# Optional: NLP model hub (will fall back to heuristics if missing)
+transformers==4.45.2
+
+
